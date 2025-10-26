@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(36, 27, 17);
+    background-size: contain;
+    color: rgba(235, 232, 225, 0.829); 
+}
+.submit{
+    color: coral;
+    border-radius: 10px;
+    border: none;
+    height: 40px;
+    width: 60px;
+}
+.reset{
+    background-color: firebrick;
+    border: none;
+    border-radius: 10px;
+    height: 40px;
+    width: 60px;
+}
+table{
+    background-color: azure;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 800px;
+    font-size: 20px;
+    
+}
+marquee{
+    background-color: rgb(77, 74, 67);
+    font-family: 'Segoe UI', Tahoma, Gen   eva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: big;
+}
+h2{
+    background-color: rgb(51, 46, 37);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-self: center ;
+    
+}
+tr{
+    background-color: rgba(12, 6, 29, 0.664);
+    
+}
+li{
+    display: inline;
+    list-style: none;
+    align-self: right;
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+    color: rgba(208, 224, 223, 0.747);
+}
+nav{
+    justify-self: right;
+}
+h1{
+    justify-self: center;
+    
+}
+img{
+    height: 150px;
+    display: inline;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+button a{
+    color: black;
+}
+.intro{
+    justify-self: left;
+}
+.ot{
+    background-color: honeydew;
+    color: rgb(5, 37, 49);
+    width: fit-content;
+}
+.form{
+   border-color: aliceblue;
+    
+}
+
+h6{
+    background-color: rgb(51, 46, 37);
+    background-size: contain;
+    font-size: 30px;
+    justify-self: left;
+    margin-bottom: 20px;
+}
+.location{
+    justify-self: center;
+}
